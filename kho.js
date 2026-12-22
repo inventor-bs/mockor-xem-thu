@@ -2,7 +2,7 @@
 const MOCKOR = {
   key: 'mockor-xem-thu',
   read() { try { return JSON.parse(localStorage.getItem(this.key)) || {}; } catch { return {}; } },
-  save(o) { try { localStorage.setItem(this.key, JSON.stringify({ ...this.read(), ...o })); } catch {} },
+  save(o) { try { localStorage.setItem(this.key, JSON.stringify({ ...this.read(), ...o })); return true; } catch { return false; } },
   clear() { try { localStorage.removeItem(this.key); } catch {} },
   // Đơn đặt ở trang bán hàng, để trang quản trị đọc
   order(o) {
@@ -22,6 +22,7 @@ const MOCKOR = {
         const x = list.find((y) => y.id === p.id) || { id: p.id, name: p.name, tone: '#E9DDD8', isNew: true };
         if (flat(x.name) !== p.name) x.name = p.name;
         x.price = pay(p); x.old = x.price < p.price ? p.price : 0;
+        if (p.imgs) { x.img = p.img; x.imgs = p.imgs; }
         more(x, p); return x;
       });
       list.splice(0, list.length, ...out.sort((a, b) => a.price - b.price));

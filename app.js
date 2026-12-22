@@ -69,7 +69,7 @@ ${c5() ? `<section class="fe"><img class="im" src="img/c005.jpg" alt="Kem nâng 
 const buy = (x, cls) => x.out ? `<div class="${cls}"><p class="het">Món này đang hết hàng.</p></div>` : `<div class="${cls}"><button class="b o" data-a="add">${S.added === x.id ? 'Đã thêm' : 'Thêm vào giỏ'}</button><button class="b" data-a="buy">Mua ngay <span class="mp">${vnd(x.price)}</span></button></div>`;
 const detail = (x) => {
   const near = x.items ? [...by(x.to).filter((y) => y !== x), ...COMBOS.filter((y) => y.to !== x.to)].slice(0, 4) : x.inn.length ? x.inn.map(find) : PRODUCTS.filter((y) => y !== x && y.cat === x.cat).slice(0, 4);
-  return `<main><div class="pd" ${x.tone ? `style="--tone:${x.tone}"` : ''}><div class="ph${x.items ? '' : ' s'}"><img src="${img(x)}" alt="${esc(x.name)}"><a class="ib bk" href="${to()}" aria-label="Quay lại">${ico(I.back)}</a></div><div class="in"><h1 class="hx">${esc(x.name)}</h1><p class="mu">${x.items ? `Combo ${x.id}, ${x.cnt} món` : esc(x.fact)}</p><div class="pp">${price(x)}</div>${buy(x, 'dk')}
+  return `<main><div class="pd" ${x.tone ? `style="--tone:${x.tone}"` : ''}><div class="ph${x.items ? '' : ' s'}"><img src="${img(x)}" alt="${esc(x.name)}"><a class="ib bk" href="${to()}" aria-label="Quay lại">${ico(I.back)}</a>${(x.imgs || []).length > 1 ? `<div class="gl">${x.imgs.map((u, i) => `<button data-g="${i}" aria-pressed="${i === 0}" aria-label="Xem ảnh ${i + 1}"><img src="${u}" alt=""></button>`).join('')}</div>` : ''}</div><div class="in"><h1 class="hx">${esc(x.name)}</h1><p class="mu">${x.items ? `Combo ${x.id}, ${x.cnt} món` : esc(x.fact)}</p><div class="pp">${price(x)}</div>${buy(x, 'dk')}
 ${x.items ? `<h2 class="h3">Trong bộ có gì</h2><ul class="it">${x.items.map((i) => `<li><span class="tn" aria-hidden="true" style="background-position:${i.pos}"></span><div><strong>${esc(i.n)}</strong><span class="mu">${esc(i.d)}</span></div></li>`).join('')}</ul>` : ''}
 <ul class="hl">${x.items ? `<li>${ico(I.web)}<span>Bán đến hết ${(x.end || '2026-12-31').split('-').reverse().join('/')}.</span></li>` : ''}<li>${ico(I.call)}<span>Shop gọi xác nhận đơn và báo phí giao hàng.</span></li><li>${ico(I.ship)}<span>Trả tiền khi nhận hàng, hoặc chuyển khoản.</span></li></ul></div></div>
 <section class="sc w rel"><div class="sh"><h2 class="h3">${x.items ? 'Bộ quà khác' : x.inn.length ? 'Bộ quà có món này' : 'Món lẻ khác'}</h2></div><div class="g n4">${near.map(tile).join('')}</div></section></main>`;
@@ -189,10 +189,11 @@ requestAnimationFrame(tick);
 const put = (id, n) => { S.cart[id] = Math.max(0, (S.cart[id] || 0) + n); if (!S.cart[id]) delete S.cart[id]; };
 
 document.addEventListener('click', (e) => {
-  const b = e.target.closest('[data-a],[data-f],[data-j],[data-q],[data-add],[data-h]');
+  const b = e.target.closest('[data-a],[data-f],[data-j],[data-q],[data-add],[data-h],[data-g]');
   if (!b) return;
   const d = b.dataset;
-  if (d.h) { show(+d.h); playing(false); }
+  if (d.g) { $('.pd .ph > img').src = b.querySelector('img').src; b.parentNode.querySelectorAll('button').forEach((e) => e.setAttribute('aria-pressed', e === b)); }
+  else if (d.h) { show(+d.h); playing(false); }
   else if (d.a === 'play') playing(!play);
   else if (d.a === 'dog') { if (!calm()) b.animate([{ transform: 'none' }, { transform: 'translateY(-26px) rotate(-4deg)' }, { transform: 'translateY(0) scale(1.04,.96)' }, { transform: 'translateY(-10px) rotate(3deg)' }, { transform: 'none' }], { duration: 700, easing: 'ease-in-out' }); }
   else if (d.j) {
