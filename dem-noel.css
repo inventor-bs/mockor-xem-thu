@@ -1,0 +1,47 @@
+/* Đêm Noel: nền tối lấy từ chính ảnh combo, chữ vàng ánh kim như poster của shop */
+:root{--bg:#232226;--ink:#F6EFE8;--mu:#C6BBB6;--hd:#F2D79B;--btn:#F2D79B;--btnh:#FFE9B8;--btnt:#2A1B1E;--soft:#302E33;--line:#8F8480;--field:#2B2A2E;--foot:#19181B;--foott:#D9CEC8;--block:#19181B;--err:#FFB3B3;--r:2px;--ff:'Mulish',Arial,sans-serif;--fh:'Playfair Display',Georgia,serif;--fw:500;color-scheme:dark}
+.h1,.h2,.h3,.hx{color:#FBF3EA}.nm{color:#FBF3EA;font-size:22px}.hd{position:relative;z-index:2}
+.hero{position:relative;margin-top:-68px}.hero .im{height:min(540px,132vw);object-position:50% 100%;-webkit-mask:linear-gradient(#000 78%,transparent);mask:linear-gradient(#000 78%,transparent)}
+.hero .ac{position:relative;margin-top:-34px;padding-top:0;text-align:center}.hero p{margin:12px auto 0;color:#E4D9D2}.h1{font-size:42px;line-height:1.12}.h1 i{color:var(--hd);display:block}
+.gr{padding-top:64px}.gr .sh{align-items:baseline;margin-bottom:20px}.h2{font-size:30px}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding:0 20px 8px;scroll-padding:0 20px;scrollbar-width:none}
+.rail .t{flex:0 0 min(290px,76vw);scroll-snap-align:start}.rail .t img{margin-bottom:16px}
+.rail .pr,.pp .pr{color:var(--hd);font-size:20px}.ol b{color:#F6EFE8}
+.hw{background:none;border-top:1px solid #45424A}.hw svg,.hl svg{color:var(--hd)}
+.pd .ph img{height:430px;-webkit-mask:linear-gradient(#000 80%,transparent);mask:linear-gradient(#000 80%,transparent)}.pd .ph.s{background:none}.pd .ph.s img{-webkit-mask:none;mask:none}
+.pd .in{padding-top:8px;text-align:center}.pd .ph.s+.in{padding-top:24px}.pp{justify-content:center}.pp .pr{font-size:30px}.it,.hl{text-align:left}.it li{border-top:1px solid #3D3B41;padding:12px 0}.it li:first-child{border:0}
+.bar{box-shadow:0 -1px 0 #45424A,0 -14px 30px rgba(0,0,0,.4)}.li+.li{border-top:1px solid #3D3B41}
+.b.l{background:var(--btn);color:var(--btnt)}.b.l:hover{background:var(--btnh)}.dn dl{background:#302E33;color:var(--ink)}.dn dl .mu{color:var(--mu)}.bk2{background:#F2D79B;color:#2A1B1E}
+@media (min-width:900px){
+.hero{margin-top:-88px;min-height:720px;display:flex;align-items:center;overflow:hidden}.hero .im{position:absolute;right:max(0px,calc((100vw - 1440px)/2));top:0;width:min(62vw,860px);height:100%;object-position:50% 72%;-webkit-mask:linear-gradient(90deg,transparent,#000 34%),linear-gradient(#000 80%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 34%),linear-gradient(#000 80%,transparent);mask-composite:intersect}
+.hero .ac{margin:60px auto 0;width:100%;max-width:1200px;padding:0 32px;text-align:left}.hero .ac>*{max-width:500px}.hero p{margin-left:0;font-size:18px}.hero .h1{font-size:68px;line-height:1.05}
+.gr{padding-top:88px}.h2{font-size:40px}.rail{max-width:1200px;margin:0 auto;padding:0 32px 8px;gap:24px}.rail .t{flex:1 1 0}.nm{font-size:25px}.rail .t:only-child{max-width:50%}
+.pd .in{text-align:left}.pp{justify-content:flex-start}.pd .ph img{height:auto;-webkit-mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+}
+/* Mỗi nhóm người nhận một màu nền, đèn dây và tuyết ở đầu trang */
+.hero{background:linear-gradient(#2A1030,#232226 70%)}.hero .pic{background:none}
+.glow{position:absolute;inset:0;background:radial-gradient(60% 45% at 78% 26%,#E0459A 0,transparent 70%);mix-blend-mode:screen;opacity:.22;pointer-events:none}
+.hero canvas.roi{height:min(540px,132vw)}
+.den{position:relative;height:56px;margin-top:40px;margin-bottom:-24px}
+.den::before,.den i{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='56'%3E%3Cpath d='M0 6Q60 34 120 6T240 6' fill='none' stroke='%238F8480' stroke-width='1.500'/%3E%3Cpath d='M120 6Q180 34 240 6' fill='none' stroke='%238F8480' stroke-width='1.500'/%3E%3C/svg%3E") 50% 0 repeat-x}
+.den::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='56'%3E%3Cpath d='M0 4Q60 36 120 4' fill='none' stroke='%23A79C94' stroke-width='1.500'/%3E%3C/svg%3E")}
+.den i{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='56'%3E%3Cg%3E%3Ccircle cx='26' cy='24' r='11' fill='%23F2D79B' opacity='.25'/%3E%3Ccircle cx='26' cy='24' r='5' fill='%23FFE9B8'/%3E%3Ccircle cx='94' cy='24' r='11' fill='%2362C48F' opacity='.25'/%3E%3Ccircle cx='94' cy='24' r='5' fill='%238BE3B0'/%3E%3C/g%3E%3C/svg%3E")}
+.den i+i{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='56'%3E%3Ccircle cx='60' cy='30' r='12' fill='%23FF6F86' opacity='.3'/%3E%3Ccircle cx='60' cy='30' r='5' fill='%23FF9BAB'/%3E%3C/svg%3E")}
+.gr{padding:48px 0 44px}.gr-me{background:linear-gradient(100deg,#35234F,#4A2358)}.gr-yeu{background:linear-gradient(100deg,#5A1528,#74203A)}.gr-ban{background:linear-gradient(100deg,#0F3B33,#1A4F3C)}.gr .mu,.gr .ol{color:#E6D9DA}
+.hd .ib{color:#F6EFE8}.rail .t{--tone:#000}
+.hw{background:#2B1A2E;border:0}
+.pd .ph:not(.s){background:none}
+@media (min-width:900px){.hero canvas.roi{height:100%}.gr{padding:72px 0 64px}.den{margin-top:0;margin-bottom:0;height:52px}.gr .sh{margin-bottom:28px}.hw{margin-top:96px}}
+@media (prefers-reduced-motion:no-preference){
+.glow{animation:tho 5s ease-in-out infinite alternate}.vao .hero .im{animation:gan 2.4s both cubic-bezier(.2,.7,.2,1)}
+.vao .hero .h1 i{animation:viet 1.300s .25s both cubic-bezier(.4,0,.2,1)}.vao .hero .h1{animation:hien 1s both}.vao .hero p,.vao .hero .b{animation:len .8s .55s both}
+.den i{animation:nhay2 1.600s ease-in-out infinite alternate}.den i+i{animation-delay:-1.600s}
+@supports (animation-timeline:view()){.rail{animation:truot linear both;animation-timeline:view();animation-range:entry 0% cover 40%}.vao .rail{scroll-behavior:auto}}
+}
+@keyframes tho{from{opacity:.05}to{opacity:.55}}
+@keyframes viet{from{clip-path:inset(-20% 100% -20% 0)}to{clip-path:inset(-20% -5% -20% 0)}}
+@keyframes nhay2{from{opacity:1}to{opacity:.25}}
+@keyframes truot{from{transform:translateX(110px)}to{transform:none}}
+.gr{overflow-x:clip}
+[data-kieu=dem-noel] .pd{background:linear-gradient(color-mix(in srgb,var(--tone,#4A2358) 24%,#232226),#232226 1000px)}[data-kieu=dem-noel] .pd .ol,[data-kieu=dem-noel] .pd .mu{color:#E3D8D4}
+@media (min-width:900px){[data-kieu=dem-noel] .pd{max-width:none;padding-left:max(32px,calc((100vw - 1136px)/2));padding-right:max(32px,calc((100vw - 1136px)/2))}}

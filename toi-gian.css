@@ -1,0 +1,32 @@
+/* Tối giản: danh sách, thấy ngay trong bộ có gì và thêm vào giỏ tại chỗ */
+:root{--bg:#fff;--ink:#17130F;--mu:#5F5A57;--hd:#17130F;--btn:#8A1F3B;--btnh:#6B1730;--btnt:#fff;--soft:#F4F2F0;--line:#8E8884;--foot:#F4F2F0;--foott:#3C3734;--block:#8A1F3B;--r:0px;--ff:'Manrope',Arial,sans-serif;--fh:'Manrope',Arial,sans-serif;--fw:700}
+.h1,.h2,.h3,.hx{letter-spacing:-.025em}.h1{font-size:34px;line-height:1.12}.h2{font-size:24px}.h3{font-size:20px}.hx{font-size:clamp(28px,3vw,38px)}
+.hd{border-bottom:1px solid #E4E0DD}.lg img{width:46px;height:46px}
+.top{padding-top:28px}.in0 p{margin-top:12px;font-size:17px;max-width:32em}
+.ch{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:20px}.ch button{border:0;background:none;padding:0;min-height:44px;color:var(--mu);font-weight:600;border-bottom:2px solid transparent}.ch button:hover{color:var(--ink)}.ch button[aria-pressed=true]{color:#8A1F3B;border-color:#8A1F3B}
+.ls{margin-top:12px}.ls li{display:flex;align-items:center;gap:12px;border-top:1px solid #E4E0DD;padding:14px 0}.ls a{flex:1;display:flex;gap:14px;align-items:center;text-decoration:none;color:var(--ink)}.ls img{flex:none;width:104px;height:104px;object-fit:cover}
+.tt{display:block}.nm{font-size:18px;display:block;letter-spacing:-.01em}.ls .mu{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;line-height:1.45;margin-top:2px}.ls .pr{display:inline-block;margin:6px 8px 0 0}.ls .ol{display:inline-block}.ol b{color:#8A1F3B}
+.ls a:hover .nm{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.ad{flex:none;width:48px;height:48px;border:1px solid #17130F;background:#fff;color:#17130F;display:grid;place-items:center;padding:0}.ad:hover{background:#F4F2F0}.ad:has(b),.ad:has(b):hover{background:#8A1F3B;border-color:#8A1F3B;color:#fff}
+.t .nm{font-size:16px}.g{gap:28px 12px}.hw{background:none;border-top:1px solid #E4E0DD}.ft .mu{color:var(--mu)}
+.b.o{box-shadow:inset 0 0 0 1px #17130F}.pd .ph img{height:300px;object-position:50% 92%}.pd .ph.s img{height:380px;object-position:50% 60%}.pd .in{padding-top:20px}
+.it li{border-top:1px solid #E4E0DD}.it .tn{width:56px;height:56px}
+@media (min-width:900px){
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.100fr);gap:72px;padding-top:64px;align-items:start}.in0{position:sticky;top:84px}.h1{font-size:46px;line-height:1.08}.h2{font-size:30px}.ch{flex-direction:column;align-items:flex-start;margin-top:28px}
+.ls{margin-top:0;border-bottom:1px solid #E4E0DD}.ls li:first-child{border-top:0;padding-top:0}.ls li{padding:20px 0;gap:24px}.ls a{gap:24px}.ls img{width:148px;height:148px}.nm{font-size:22px}.ls .mu{font-size:15px;max-width:34em}.t .nm{font-size:17px}
+.pd .ph img,.pd .ph.s img{height:auto;object-position:50% 50%}
+}
+/* Bộ nào đã chọn thì cả hàng lên màu của bộ đó, thanh giỏ trượt lên */
+.ls li{position:relative;isolation:isolate;margin:0 -20px;padding-left:20px;padding-right:20px}.ls li::before{content:"";position:absolute;z-index:-1;inset:0;background:var(--tone);transform:scaleX(0);transform-origin:100% 50%}.ls li.co1::before{transform:none}.ls li.co1 .mu,.ls li.co1 .ol{color:#4A3B3D}.ls li.co1 .ol b{color:#6B1730}
+.in0 .h1{color:#8A1F3B}.ls .ad b{font-size:18px}
+.mini{position:sticky;bottom:0;z-index:4;padding:12px 20px;background:linear-gradient(transparent,#fff 30%)}.mini .b{width:100%;justify-content:space-between;max-width:560px;margin:0 auto;display:flex}
+.hw{background:#F7E9E4;border:0}.ft{background:#8A1F3B;color:#FBE9EA}.ft .ln{color:#FBE9EA}
+.pd .ph:not(.s){background:var(--tone)}
+@media (min-width:900px){.ls li{margin:0}.ls li:first-child{padding-top:20px}.mini{padding:16px 32px}}
+@media (prefers-reduced-motion:no-preference){
+.ls li::before{transition:transform .35s cubic-bezier(.3,.7,.2,1)}.ls a:hover img{transform:scale(1.05)}.ls img{transition:transform .5s cubic-bezier(.2,.7,.2,1)}.ad:hover svg{transform:rotate(90deg)}.ad svg{transition:transform .3s}
+.moi::before{animation:to .45s both cubic-bezier(.3,.7,.2,1)}.ad b{animation:no .35s cubic-bezier(.2,.8,.3,1.5)}.len .mini{animation:keo .45s both cubic-bezier(.2,.8,.3,1.1)}
+.vao .in0{animation:len .6s both}.vao .ls li{animation:len .5s both cubic-bezier(.2,.7,.2,1)}.vao .ls li:nth-child(2){animation-delay:.05s}.vao .ls li:nth-child(3){animation-delay:.1s}.vao .ls li:nth-child(4){animation-delay:.15s}.vao .ls li:nth-child(n+5){animation-delay:.2s}
+}
+@keyframes to{from{transform:scaleX(0)}to{transform:none}}
+@keyframes keo{from{transform:translateY(100%)}to{transform:none}}

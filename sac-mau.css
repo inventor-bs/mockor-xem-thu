@@ -1,0 +1,30 @@
+/* Sắc màu: mỗi bộ quà một màu, chú chó làm người gợi ý */
+:root{--bg:#FFFDF8;--ink:#33202A;--mu:#6A5560;--hd:#6B1F36;--btn:#8A2440;--btnh:#6B1F36;--btnt:#fff;--soft:#FBE3DF;--line:#A98590;--field:#fff;--foot:#6B1F36;--foott:#FBE3DF;--block:#8A2440;--r:18px;--ff:'Nunito',Arial,sans-serif;--fh:'Baloo 2',Arial,sans-serif;--fw:700}
+.b,.tx{font-weight:800}.b{border-radius:28px}.h1{font-size:40px;line-height:1.08}.h2{font-size:30px;line-height:1.15}.nm{font-size:20px;line-height:1.2}.pr{font-weight:800}
+.ask{background:#8A2440;color:#fff;overflow:hidden}.ask .w{padding-top:36px;position:relative}.ask .h1{color:#fff}.ask p{margin-top:10px;font-size:17px;color:#FBDDD9;text-wrap:balance}
+.ask img{width:min(300px,76vw);margin:28px auto -56px}.ask .pk{margin-top:24px}.pk button{border-radius:30px;font-weight:800;padding:0 24px;background:#fff;color:#6B1F36}.pk button:nth-child(1){background:#FBDD8B}.pk button:nth-child(2){background:#F8C9D3}.pk button:nth-child(3){background:#CDE3EC}.pk .n,.pk button[aria-pressed=true] .n{color:#4A2230;font-weight:700}.pk button[aria-pressed=true]{color:#33202A;box-shadow:0 0 0 4px #fff}
+.g{gap:12px}.t:not(.p){background:var(--tone);border-radius:22px;padding:8px 8px 16px}.t:not(.p) img{border-radius:16px}.t:not(.p)>span{padding:0 6px}.t:not(.p) .nm{color:#33202A}.t:not(.p) .ol{color:#4F3C45}.t:not(.p) .ol b{color:#6B1F36;font-weight:800}
+.hw{background:#FBDD8B}.hw svg{color:#6B1F36}.hw .mu{color:#4F3C45}
+.pd .ph:not(.s){background:var(--tone);padding:84px 20px 0}.pd .ph:not(.s) img{height:auto;aspect-ratio:1;border-radius:24px;margin-bottom:-40px;position:relative}.pd .ph:not(.s)+.in{padding-top:64px}.bk{border-radius:24px;background:#fff}
+.it{display:grid;gap:8px}.it li{background:color-mix(in srgb,var(--tone) 55%,#fff);border-radius:20px;padding:8px}.it .tn{border-radius:14px}.it .mu{color:#4F3C45}
+.li img{border-radius:18px}.q button{border-radius:22px}.fd input,.ra{border-radius:16px}.em{border-radius:28px}.bk2{background:#FBDD8B}
+@media (min-width:900px){
+.h1{font-size:64px;line-height:1.02}.h2{font-size:42px}.nm{font-size:22px}.ask .w{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:end;padding-top:56px}.say{padding-bottom:64px}.ask img{width:100%;max-width:470px;margin:0 auto -60px;align-self:end}.ask .pk{max-width:480px}
+.g{gap:20px}.t:not(.p){padding:10px 10px 20px}
+.pd .ph:not(.s){padding:40px;border-radius:36px}.pd .ph:not(.s) img{margin:0;border-radius:24px}.pd .ph:not(.s)+.in{padding-top:16px}
+}
+/* Màu nền đổi theo người nhận, đồ chơi Giáng sinh lơ lửng */
+.ask{--a:#8A2440;--n:#FFF3DC;background:var(--a);position:relative;transition:background-color .5s}.nen{padding-bottom:56px;background:var(--n,#FFF3DC);transition:background-color .5s}.nen .sc{padding-top:48px}
+[data-nhom=me] .ask{--a:#8A4408}[data-nhom=yeu] .ask{--a:#A81E4E}[data-nhom=ban] .ask{--a:#17587A}[data-nhom=me] .nen{--n:#FFE9B5}[data-nhom=yeu] .nen{--n:#FFE0E8}[data-nhom=ban] .nen{--n:#DDF0F8}
+.ask p{color:#FFF1EC}.ask img{cursor:pointer;position:relative}
+.deco svg{position:absolute;width:44px;height:44px}.deco svg:nth-child(1){right:22px;top:20px;width:38px}.deco svg:nth-child(2){left:10px;bottom:120px}.deco svg:nth-child(3){right:8px;bottom:26px;width:56px;height:56px}.deco svg:nth-child(4){left:52px;bottom:22px;width:28px}.deco svg:nth-child(5){right:18px;bottom:186px;width:34px}.deco svg:nth-child(6){display:none}
+.g.n4 .t.p .nm{font-weight:700}.pic{border-radius:18px}.t:not(.p) .pic{border-radius:16px}.t:not(.p){box-shadow:0 0 0 0 transparent}.t:not(.p) .pic+.nm{padding-top:2px}
+@media (min-width:900px){.nen{padding-bottom:88px}.nen .sc{padding-top:72px}.deco svg:nth-child(1){right:46%;top:44px;width:56px;height:56px}.deco svg:nth-child(2){left:auto;right:38px;bottom:auto;top:70px;width:72px;height:72px}.deco svg:nth-child(3){right:42%;bottom:36px;width:88px;height:88px}.deco svg:nth-child(4){left:auto;right:5%;bottom:70px;width:48px;height:48px}.deco svg:nth-child(5){right:36%;top:240px;bottom:auto;width:50px;height:50px}.deco svg:nth-child(6){display:block;right:10%;top:36px;width:30px}}
+@media (prefers-reduced-motion:no-preference){
+.deco svg{animation:lo 4.5s ease-in-out infinite alternate}.deco svg:nth-child(2n){animation-duration:3.400s;animation-delay:-1.500s}.deco svg:nth-child(3n){animation-duration:5.500s;animation-delay:-2s}
+.vao .ask img{animation:nhay 1s both cubic-bezier(.3,.6,.3,1)}.vao .ask .h1{animation:no 0s}.vao .pk button{animation:hien .55s .2s both cubic-bezier(.2,.8,.3,1.3)}.vao .pk button:nth-child(2){animation-delay:.3s}.vao .pk button:nth-child(3){animation-delay:.4s}
+.t:not(.p){transition:transform .3s cubic-bezier(.2,.8,.3,1.4),box-shadow .3s}.t:not(.p):hover{transform:translateY(-8px) rotate(-1.200deg);box-shadow:0 18px 26px -14px rgba(107,31,54,.45)}.t:not(.p):hover .pic{box-shadow:none}
+@supports (animation-timeline:view()){.vao .nen .t{animation:nay linear both;animation-timeline:view();animation-range:entry 0% entry 100%}}
+}
+@keyframes lo{from{transform:translateY(-8px) rotate(-8deg)}to{transform:translateY(12px) rotate(10deg)}}
+@keyframes nay{from{transform:translateY(50px) scale(.86) rotate(2deg)}70%{transform:translateY(-4px) scale(1.02)}to{transform:none}}
